@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taller Grid</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <button class="toggle-menu" id="toggle-menu">☰</button>
+      <h1>Cabecera</h1>
+    </header>
+    <div class="grid-container">
+      <nav id="side-bar" class="side-bar">
+        <ul>
+          <li><a href="#">Inicio</a></li>
+          <li><a href="#">Perfil</a></li>
+        </ul>
+      </nav>
+      <main>
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+      </main>
+    </div>
+    <footer>Todos los derechos reservados a lucho🍻</footer>
+  </body>
+  <script>
+    const toggle = document.getElementById('toggle-menu');
+    const sidebar = document.getElementById('side-bar');
+
+    toggle.addEventListener('click', ()=>{
+      sidebar.classList.toggle("open");
+    });
+
+  </script>
+</html>
